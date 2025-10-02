@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Training Site</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css"/>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">GSAP Master</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gallery">Galerie</a></li>
+                <li><a href="#article">Article</a></li>
+                <li><a href="#testimonials">Témoignages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content" id="hero-content">
+            <h1 style="color: white;">Hello world!</h1>
+            <h1 class="hero-title">Bienvenue sur GSAP Training</h1>
+            <p class="hero-subtitle">Apprenez à animer vos sites web comme un pro</p>
+            <button class="cta-button" id="cta-button">Commencer</button>
+        </div>
+        <div class="hero-image animate__animated animate__fadeInUp animate__slower" id="hero-image">
+            <div class="hero-shape shape-1">
+                <img src="assets/images/1.jpg" alt="">
+            </div>
+            <div class="hero-shape shape-2">
+                <img src="assets/images/2.jpg" alt="">
+            </div>
+            <div class="hero-shape shape-3">
+                <img src="assets/images/3.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+    <div class="container">
+        <div class="stat-item">
+        <div class="stat-number" data-target="1000" data-suffix="+">0</div>
+        <div class="stat-label">Animations</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-number" data-target="500" data-suffix="+">0</div>
+        <div class="stat-label">Utilisateurs</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-number" data-target="50" data-suffix="+">0</div>
+        <div class="stat-label">Tutoriels</div>
+        </div>
+        <div class="stat-item">
+        <!-- Pour 24/7 : on anime 24 et on ajoute "/7" en suffixe -->
+        <div class="stat-number" data-target="24" data-suffix="/7">0</div>
+        <div class="stat-label">Support</div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container" id="features_div">
+            <h2 class="section-title">Nos Features</h2>
+            <div class="features-grid">
+                <div class="feature-card" id="feature1">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Performance</h3>
+                    <p>Des animations ultra-rapides et optimisées pour tous les navigateurs</p>
+                </div>
+                <div class="feature-card" id="feature2">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Design</h3>
+                    <p>Interface moderne et intuitive pour créer facilement</p>
+                </div>
+                <div class="feature-card" id="feature3">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Rapidité</h3>
+                    <p>Développez vos animations en quelques minutes seulement</p>
+                </div>
+                <div class="feature-card" id="feature4">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Flexibilité</h3>
+                    <p>Personnalisez chaque aspect de vos animations</p>
+                </div>
+                <div class="feature-card" id="feature5">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive</h3>
+                    <p>Parfait sur mobile, tablette et desktop</p>
+                </div>
+                <div class="feature-card" id="feature6">
+                    <div class="feature-icon">💡</div>
+                    <h3>Innovation</h3>
+                    <p>Toujours à la pointe des nouvelles technologies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Carousel Section -->
+    <section id="gallery" class="carousel-section">
+        <div class="container">
+            <h2 class="section-title">Galerie d'Images</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" id="previous_img">←</button>
+                <div class="carousel-track-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="assets/images/1.jpg" alt="Image 1" class="active">
+                            <div class="slide-caption">Paysage Magnifique</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/2.jpg" alt="Image 2">
+                            <div class="slide-caption">Architecture Moderne</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/1.jpg" alt="Image 3">
+                            <div class="slide-caption">Nature Sauvage</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/3.jpg" alt="Image 4">
+                            <div class="slide-caption">Ville Nocturne</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/images/2.jpg" alt="Image 5">
+                            <div class="slide-caption">Coucher de Soleil</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" id="next_img">→</button>
+            </div>
+            <div class="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- Cards Grid Section -->
+    <section class="cards-section">
+        <div class="container">
+            <h2 class="section-title">Nos Projets</h2>
+            <div class="cards-grid">
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/images/2.jpg" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Projet Alpha</h3>
+                        <p>Une application web innovante avec des animations fluides</p>
+                        <a href="#" class="card-link">Voir plus →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/images/1.jpg" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Projet Beta</h3>
+                        <p>Site e-commerce avec effets parallax captivants</p>
+                        <a href="#" class="card-link">Voir plus →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/images/3.jpg" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Projet Gamma</h3>
+                        <p>Portfolio créatif avec transitions uniques</p>
+                        <a href="#" class="card-link">Voir plus →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-image">
+                        <img src="assets/images/2.jpg" alt="">
+                    </div>
+                    <div class="card-content">
+                        <h3>Projet Delta</h3>
+                        <p>Landing page avec scroll animations</p>
+                        <a href="#" class="card-link">Voir plus →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Long Article Section -->
+    <section id="article" class="article-section">
+        <div class="container-narrow">
+            <article class="article">
+                <h2 class="article-title">L'Art de l'Animation Web avec GSAP</h2>
+                <div class="article-meta">
+                    <span class="author">Par John Doe</span>
+                    <span class="date">15 Mars 2024</span>
+                    <span class="reading-time">10 min de lecture</span>
+                </div>
+                
+                <div class="article-image-hero">
+                    <img src="assets/images/2.jpg" alt="">
+                </div>
+                
+                <div class="article-content">
+                    <p class="article-intro">
+                        L'animation web est devenue un élément crucial de l'expérience utilisateur moderne. 
+                        GSAP (GreenSock Animation Platform) s'impose comme la solution de référence pour 
+                        créer des animations performantes et créatives.
+                    </p>
+
+                    <h3>Pourquoi GSAP ?</h3>
+                    <p>
+                        GSAP est une bibliothèque JavaScript puissante qui permet de créer des animations 
+                        fluides et performantes. Contrairement aux animations CSS traditionnelles, GSAP offre 
+                        un contrôle précis et une compatibilité exceptionnelle avec tous les navigateurs.
+                    </p>
+
+                    <p>
+                        La bibliothèque se distingue par sa performance optimale, même sur les appareils 
+                        mobiles les moins puissants. Elle utilise des algorithmes intelligents pour calculer 
+                        les animations de manière efficace, garantissant 60 images par seconde même avec des 
+                        animations complexes.
+                    </p>
+
+                    <blockquote class="article-quote">
+                        "GSAP a révolutionné la façon dont nous créons des expériences web interactives. 
+                        C'est l'outil que tout développeur frontend devrait maîtriser."
+                    </blockquote>
+
+                    <h3>Les Principes de Base</h3>
+                    <p>
+                        Pour commencer avec GSAP, il faut comprendre quelques concepts fondamentaux. 
+                        Les tweens sont les animations de base qui interpolent les valeurs de propriétés 
+                        sur une période donnée. Les timelines permettent d'organiser plusieurs tweens 
+                        de manière séquentielle ou parallèle.
+                    </p>
+
+                    <p>
+                        L'API de GSAP est intuitive et chainable. Vous pouvez créer une animation simple 
+                        en quelques lignes de code, puis la complexifier progressivement. La courbe 
+                        d'apprentissage est douce, mais les possibilités sont infinies.
+                    </p>
+
+                    <h3>Techniques Avancées</h3>
+                    <p>
+                        Une fois les bases maîtrisées, GSAP ouvre la porte à des techniques avancées. 
+                        Le ScrollTrigger plugin permet de déclencher des animations basées sur la position 
+                        de scroll. Le Draggable plugin ajoute des interactions tactiles fluides. Le 
+                        MorphSVG permet de transformer des formes SVG de manière organique.
+                    </p>
+
+                    <p>
+                        Les animations basées sur le scroll sont particulièrement populaires dans le design 
+                        web moderne. Elles créent un sentiment de profondeur et guident naturellement 
+                        l'attention de l'utilisateur à travers le contenu. Avec ScrollTrigger, vous pouvez 
+                        créer des effets parallax, des animations de révélation progressive, et des 
+                        transitions fluides entre les sections.
+                    </p>
+
+                    <div class="article-highlight">
+                        <h4 class="astuce_pro">Astuce Pro</h4>
+                        <p>
+                            Utilisez toujours la propriété 'will-change' CSS pour optimiser les performances 
+                            de vos animations. GSAP peut le faire automatiquement avec l'option force3D.
+                        </p>
+                    </div>
+
+                    <h3>Performance et Optimisation</h3>
+                    <p>
+                        La performance est cruciale pour une bonne expérience utilisateur. GSAP est déjà 
+                        optimisé par défaut, mais quelques bonnes pratiques peuvent faire la différence. 
+                        Privilégiez les transformations CSS (translate, scale, rotate) plutôt que les 
+                        propriétés qui déclenchent des reflows comme left, top, width ou height.
+                    </p>
+
+                    <p>
+                        Utilisez les timelines pour organiser vos animations complexes. Non seulement cela 
+                        rend votre code plus lisible, mais cela permet aussi à GSAP d'optimiser l'exécution. 
+                        Les timelines peuvent être mises en pause, inversées, ou accélérées dynamiquement.
+                    </p>
+
+                    <p>
+                        La méthode .set() est parfaite pour initialiser les états sans animation. Elle est 
+                        instantanée et ne consomme pas de ressources. Utilisez-la pour positionner vos 
+                        éléments avant le début de votre animation principale.
+                    </p>
+
+                    <h3>Créativité et Design</h3>
+                    <p>
+                        Au-delà de la technique, GSAP est un outil créatif. Les meilleures animations 
+                        racontent une histoire, guident l'utilisateur, et créent une expérience mémorable. 
+                        Pensez à l'animation comme à un langage visuel qui communique avec vos utilisateurs.
+                    </p>
+
+                    <p>
+                        L'animation ne doit jamais être gratuite. Chaque mouvement devrait avoir un but : 
+                        attirer l'attention, indiquer une action, fournir du feedback, ou simplement 
+                        créer du plaisir. Les micro-interactions, ces petites animations qui répondent 
+                        aux actions de l'utilisateur, sont particulièrement efficaces.
+                    </p>
+
+                    <p>
+                        Expérimentez avec l'easing (les courbes d'accélération). GSAP offre une vaste 
+                        collection de fonctions d'easing, et vous pouvez même créer les vôtres avec 
+                        CustomEase. Un bon easing peut transformer une animation banale en quelque chose 
+                        de spécial et naturel.
+                    </p>
+
+                    <h3>L'Écosystème GSAP</h3>
+                    <p>
+                        GSAP n'est pas qu'une simple bibliothèque, c'est un écosystème complet. La 
+                        communauté est active et partageuse. Le forum officiel regorge d'exemples et 
+                        de solutions. CodePen est rempli de démos inspirantes créées par des développeurs 
+                        du monde entier.
+                    </p>
+
+                    <p>
+                        La documentation officielle est exemplaire. Chaque fonction est documentée avec 
+                        des exemples interactifs. Les guides couvrent des sujets du niveau débutant au 
+                        niveau expert. C'est une ressource inestimable pour tout développeur travaillant 
+                        avec GSAP.
+                    </p>
+
+                    <h3>Conclusion</h3>
+                    <p>
+                        Maîtriser GSAP ouvre des possibilités infinies pour créer des expériences web 
+                        engageantes. Que vous créiez un portfolio créatif, un site e-commerce dynamique, 
+                        ou une application web interactive, GSAP vous donne les outils pour donner vie 
+                        à votre vision.
+                    </p>
+
+                    <p>
+                        N'ayez pas peur d'expérimenter. Commencez simple, puis poussez progressivement 
+                        les limites. La pratique est la clé. Créez des projets personnels, participez à 
+                        des défis de code, et inspirez-vous du travail des autres. Avec le temps, 
+                        l'animation deviendra une seconde nature.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container" id="testimonials_div">
+            <h2 class="section-title">Ce qu'ils disent de nous</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"></div>
+                    <p class="testimonial-text">
+                        "GSAP a complètement transformé ma façon de créer des sites web. Les animations 
+                        sont fluides et les performances excellentes !"
+                    </p>
+                    <div class="testimonial-author">Marie Dubois</div>
+                    <div class="testimonial-role">Designer Web</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"></div>
+                    <p class="testimonial-text">
+                        "Un outil indispensable pour tout développeur frontend. La documentation est 
+                        claire et les possibilités infinies."
+                    </p>
+                    <div class="testimonial-author">Pierre Martin</div>
+                    <div class="testimonial-role">Développeur Frontend</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"></div>
+                    <p class="testimonial-text">
+                        "Grâce à GSAP, j'ai pu créer des expériences utilisateur uniques qui démarquent 
+                        mes projets de la concurrence."
+                    </p>
+                    <div class="testimonial-author">Sophie Laurent</div>
+                    <div class="testimonial-role">UI/UX Designer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container" id="newsletter_div">
+            <div class="newsletter-content">
+                <h2>Restez Informé</h2>
+                <p>Inscrivez-vous à notre newsletter pour recevoir les derniers tutoriels et astuces</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Votre email" class="newsletter-input">
+                    <button type="submit" class="newsletter-button">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" id="section-title_contact">Contactez-nous</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Envoyez-nous un message</h3>
+                    <p>Nous sommes là pour répondre à toutes vos questions</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>contact@gsapmaster.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+33 1 23 45 67 89</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Paris, France</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nom" class="form-input">
+                    <input type="email" placeholder="Email" class="form-input">
+                    <textarea placeholder="Message" class="form-textarea" rows="5"></textarea>
+                    <button type="submit" class="form-button">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container" id="footer_div">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>GSAP Master</h4>
+                    <p>Apprenez l'animation web comme un professionnel</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                        <li><a href="#article">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Tutoriels</a></li>
+                        <li><a href="#">Forum</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GSAP Master. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Library -->
+    <!-- GSAP Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- ScrollTrigger Plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Your Animation Script -->
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>
